@@ -398,7 +398,7 @@ function UploadScreen({ onParse }) {
             </svg>
           </div>
           <div>
-            <p className="text-sm font-semibold text-zinc-100 leading-none">jPOS Inspector</p>
+            <p className="text-sm font-semibold text-zinc-100 leading-none">jPOS</p>
             <p className="text-[11px] text-zinc-600 mt-0.5">TransactionManager log viewer</p>
           </div>
         </div>
